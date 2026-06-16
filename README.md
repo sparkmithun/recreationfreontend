@@ -42,16 +42,17 @@ npm run dev
 Create a `.env` file in this frontend project root:
 
 ```bash
-VITE_API_BASE_URL=http://localhost:3001
+VITE_API_BASE_URL=https://recreationbackend.onrender.com
 ```
 
 ## Scripts
 
-| Command          | Description                          |
-| ---------------- | ------------------------------------ |
-| `npm run dev`    | Run the Vite frontend dev server     |
-| `npm run client` | Run the Vite frontend dev server     |
-| `npm run build`  | Type-check & build the client        |
+| Command          | Description                                  |
+| ---------------- | -------------------------------------------- |
+| `npm run dev`    | Run the Vite frontend dev server (localhost) |
+| `npm run client` | Run the Vite frontend dev server (localhost) |
+| `npm run start`  | Run Vite exposed to all interfaces (deploy)  |
+| `npm run build`  | Type-check & build the client                |
 
 ## Project structure
 
