@@ -14,5 +14,10 @@ export default defineConfig({
     port: process.env.PORT ? parseInt(process.env.PORT) : 5173,
     host: "0.0.0.0",
     strictPort: false,
+    allowedHosts: [
+      "localhost",
+      "127.0.0.1",
+      "recreationfreontend.onrender.com",
+    ],
   },
 })
